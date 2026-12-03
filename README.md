@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/lakshya0206-bit/LEETCODE/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/lakshya0206-bit/LEETCODE/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1567-maximum-length-of-subarray-with-positive-product](https://github.com/lakshya0206-bit/LEETCODE/tree/master/1567-maximum-length-of-subarray-with-positive-product) |
+| [1748-sum-of-unique-elements](https://github.com/lakshya0206-bit/LEETCODE/tree/master/1748-sum-of-unique-elements) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/lakshya0206-bit/LEETCODE/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [3477-fruits-into-baskets-ii](https://github.com/lakshya0206-bit/LEETCODE/tree/master/3477-fruits-into-baskets-ii) |
 ## Binary Search
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1189-maximum-number-of-balloons](https://github.com/lakshya0206-bit/LEETCODE/tree/master/1189-maximum-number-of-balloons) |
+| [1748-sum-of-unique-elements](https://github.com/lakshya0206-bit/LEETCODE/tree/master/1748-sum-of-unique-elements) |
 ## String
 |  |
 | ------- |
@@ -286,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0767-reorganize-string) |
 | [1189-maximum-number-of-balloons](https://github.com/lakshya0206-bit/LEETCODE/tree/master/1189-maximum-number-of-balloons) |
+| [1748-sum-of-unique-elements](https://github.com/lakshya0206-bit/LEETCODE/tree/master/1748-sum-of-unique-elements) |
 ## Newton's Method
 |  |
 | ------- |
