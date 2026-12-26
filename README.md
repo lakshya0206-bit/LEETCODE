@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0377-combination-sum-iv](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0377-combination-sum-iv) |
 | [0416-partition-equal-subset-sum](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0416-partition-equal-subset-sum) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0474-ones-and-zeroes](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0474-ones-and-zeroes) |
 | [0496-next-greater-element-i](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0496-next-greater-element-i) |
 | [0502-ipo](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0502-ipo) |
 | [0503-next-greater-element-ii](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0503-next-greater-element-ii) |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0424-longest-repeating-character-replacement) |
 | [0434-number-of-segments-in-a-string](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0434-number-of-segments-in-a-string) |
+| [0474-ones-and-zeroes](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0474-ones-and-zeroes) |
 | [0692-top-k-frequent-words](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0767-reorganize-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/lakshya0206-bit/LEETCODE/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -272,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0377-combination-sum-iv](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0377-combination-sum-iv) |
 | [0392-is-subsequence](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0392-is-subsequence) |
 | [0416-partition-equal-subset-sum](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0474-ones-and-zeroes) |
 | [0509-fibonacci-number](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0509-fibonacci-number) |
 | [0740-delete-and-earn](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0740-delete-and-earn) |
 | [0746-min-cost-climbing-stairs](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0746-min-cost-climbing-stairs) |
@@ -502,10 +505,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0279-perfect-squares](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0474-ones-and-zeroes) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0474-ones-and-zeroes) |
 ## Complete Knapsack
 |  |
 | ------- |
