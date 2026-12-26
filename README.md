@@ -165,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0202-happy-number) |
+| [0279-perfect-squares](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0279-perfect-squares) |
 | [0509-fibonacci-number](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0509-fibonacci-number) |
 | [0973-k-closest-points-to-origin](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 | [1137-n-th-tribonacci-number](https://github.com/lakshya0206-bit/LEETCODE/tree/master/1137-n-th-tribonacci-number) |
@@ -265,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0213-house-robber-ii) |
+| [0279-perfect-squares](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0322-coin-change) |
 | [0337-house-robber-iii](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0337-house-robber-iii) |
 | [0377-combination-sum-iv](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0377-combination-sum-iv) |
@@ -449,6 +451,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0112-path-sum](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0226-invert-binary-tree) |
+| [0279-perfect-squares](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0322-coin-change) |
 ## Binary Search Tree
 |  |
@@ -496,6 +499,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0416-partition-equal-subset-sum) |
 ## 0-1 Knapsack
@@ -505,5 +509,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Complete Knapsack
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
