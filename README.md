@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0057-insert-interval) |
+| [0063-unique-paths-ii](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0063-unique-paths-ii) |
 | [0074-search-a-2d-matrix](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0074-search-a-2d-matrix) |
 | [0088-merge-sorted-array](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0088-merge-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0063-unique-paths-ii) |
 | [0074-search-a-2d-matrix](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0240-search-a-2d-matrix-ii) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/lakshya0206-bit/LEETCODE/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
@@ -271,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/lakshya0206-bit/LEETCODE/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
